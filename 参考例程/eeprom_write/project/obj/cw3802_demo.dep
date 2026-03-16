@@ -1,0 +1,35 @@
+Dependencies for Project 'cw3802', Target 'demo': (DO NOT MODIFY !)
+F (..\src\startup_cw3802.s)(0x608526F9)(--cpu Cortex-M0+ --li -g --16 --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_demo-ID:\Keil5.27\Pack\ARM\CMSIS\5.5.1\Device\ARM\ARMCM0plus\Include-ID:\Keil5.27\Core\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 527" --pd "ARMCM0P SETA 1"--list .\startup_cw3802.lst --xref -o .\obj\startup_cw3802.o --depend .\obj\startup_cw3802.d)
+F (..\src\system_cw3802.c)(0x54C735A2)(-c --cpu Cortex-M0+ -D__MICROLIB --li -g -O0 -Otime --apcs=interwork -I ..\inc -I ..\Library\CMSIS\Include -I ..\Library\Device\ChipWise\cw3802\Include -I ..\Library\StdDriver\inc -I ..\sub_func -I ..\sub_func\8900 -I ..\sub_func\ble_updata -I ..\sub_func-I.\RTE\_demo-ID:\Keil5.27\Pack\ARM\CMSIS\5.5.1\Device\ARM\ARMCM0plus\Include-ID:\Keil5.27\Core\ARM\CMSIS\Include-D__UVISION_VERSION="527" -DARMCM0P-o .\obj\system_cw3802.o --omf_browse .\obj\system_cw3802.crf --depend .\obj\system_cw3802.d)
+I (D:\Keil5.27\Core\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (..\Library\Device\ChipWise\cw3802\Include\cw3802.h)(0x60865AC6)
+I (..\Library\CMSIS\Include\core_cm0.h)(0x54C735A4)
+I (..\Library\CMSIS\Include\core_cmInstr.h)(0x54C735A4)
+I (..\Library\CMSIS\Include\core_cmFunc.h)(0x54C735A4)
+I (..\Library\Device\ChipWise\cw3802\Include\system_cw3802.h)(0x54C735A4)
+I (D:\Keil5.27\Core\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+I (..\Library\StdDriver\inc\clk.h)(0x54D2C922)
+I (..\Library\StdDriver\inc\gpio.h)(0x5ECE04F8)
+I (..\Library\StdDriver\inc\timer.h)(0x608538CF)
+F (..\src\main.c)(0x60867553)(-c --cpu Cortex-M0+ -D__MICROLIB --li -g -O0 -Otime --apcs=interwork -I ..\inc -I ..\Library\CMSIS\Include -I ..\Library\Device\ChipWise\cw3802\Include -I ..\Library\StdDriver\inc -I ..\sub_func -I ..\sub_func\8900 -I ..\sub_func\ble_updata -I ..\sub_func-I.\RTE\_demo-ID:\Keil5.27\Pack\ARM\CMSIS\5.5.1\Device\ARM\ARMCM0plus\Include-ID:\Keil5.27\Core\ARM\CMSIS\Include-D__UVISION_VERSION="527" -DARMCM0P-o .\obj\main.o --omf_browse .\obj\main.crf --depend .\obj\main.d)
+I (..\Library\Device\ChipWise\cw3802\Include\cw3802.h)(0x60865AC6)
+I (..\Library\CMSIS\Include\core_cm0.h)(0x54C735A4)
+I (D:\Keil5.27\Core\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (..\Library\CMSIS\Include\core_cmInstr.h)(0x54C735A4)
+I (..\Library\CMSIS\Include\core_cmFunc.h)(0x54C735A4)
+I (..\Library\Device\ChipWise\cw3802\Include\system_cw3802.h)(0x54C735A4)
+I (D:\Keil5.27\Core\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+I (..\Library\StdDriver\inc\clk.h)(0x54D2C922)
+I (..\Library\StdDriver\inc\gpio.h)(0x5ECE04F8)
+I (..\Library\StdDriver\inc\timer.h)(0x608538CF)
+F (..\Library\StdDriver\src\gpio.c)(0x60863252)(-c --cpu Cortex-M0+ -D__MICROLIB --li -g -O0 -Otime --apcs=interwork -I ..\inc -I ..\Library\CMSIS\Include -I ..\Library\Device\ChipWise\cw3802\Include -I ..\Library\StdDriver\inc -I ..\sub_func -I ..\sub_func\8900 -I ..\sub_func\ble_updata -I ..\sub_func-I.\RTE\_demo-ID:\Keil5.27\Pack\ARM\CMSIS\5.5.1\Device\ARM\ARMCM0plus\Include-ID:\Keil5.27\Core\ARM\CMSIS\Include-D__UVISION_VERSION="527" -DARMCM0P-o .\obj\gpio.o --omf_browse .\obj\gpio.crf --depend .\obj\gpio.d)
+I (..\Library\StdDriver\inc\gpio.h)(0x5ECE04F8)
+I (D:\Keil5.27\Core\ARM\ARMCC\include\stdint.h)(0x599ECD2E)
+I (..\Library\Device\ChipWise\cw3802\Include\cw3802.h)(0x60865AC6)
+I (..\Library\CMSIS\Include\core_cm0.h)(0x54C735A4)
+I (..\Library\CMSIS\Include\core_cmInstr.h)(0x54C735A4)
+I (..\Library\CMSIS\Include\core_cmFunc.h)(0x54C735A4)
+I (..\Library\Device\ChipWise\cw3802\Include\system_cw3802.h)(0x54C735A4)
+I (D:\Keil5.27\Core\ARM\ARMCC\include\stdio.h)(0x599ECD2C)
+I (..\Library\StdDriver\inc\clk.h)(0x54D2C922)
+I (..\Library\StdDriver\inc\timer.h)(0x608538CF)

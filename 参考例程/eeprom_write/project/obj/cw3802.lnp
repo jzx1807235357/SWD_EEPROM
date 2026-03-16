@@ -1,0 +1,9 @@
+--cpu Cortex-M0+
+".\obj\startup_cw3802.o"
+".\obj\system_cw3802.o"
+".\obj\main.o"
+".\obj\gpio.o"
+--library_type=microlib --strict --scatter ".\obj\cw3802.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --symbols
+--info sizes --info totals
+--list ".\cw3802.map" -o .\obj\cw3802.axf

@@ -1,0 +1,13 @@
+.\obj\cw3802_it.o: ..\src\cw3802_it.c
+.\obj\cw3802_it.o: ..\Library\Device\ChipWise\cw3802\Include\cw3802.h
+.\obj\cw3802_it.o: ..\Library\CMSIS\Include\core_cm0.h
+.\obj\cw3802_it.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\cw3802_it.o: ..\Library\CMSIS\Include\core_cmInstr.h
+.\obj\cw3802_it.o: ..\Library\CMSIS\Include\core_cmFunc.h
+.\obj\cw3802_it.o: ..\Library\Device\ChipWise\cw3802\Include\system_cw3802.h
+.\obj\cw3802_it.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\cw3802_it.o: ..\Library\StdDriver\inc\clk.h
+.\obj\cw3802_it.o: ..\Library\Device\ChipWise\cw3802\Include\cw3802.h
+.\obj\cw3802_it.o: ..\Library\StdDriver\inc\gpio.h
+.\obj\cw3802_it.o: ..\Library\StdDriver\inc\timer.h
+.\obj\cw3802_it.o: ..\inc\timer_misc.h

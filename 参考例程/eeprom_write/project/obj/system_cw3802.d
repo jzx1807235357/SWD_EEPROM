@@ -1,0 +1,12 @@
+.\obj\system_cw3802.o: ..\src\system_cw3802.c
+.\obj\system_cw3802.o: D:\Keil5.27\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\obj\system_cw3802.o: ..\Library\Device\ChipWise\cw3802\Include\cw3802.h
+.\obj\system_cw3802.o: ..\Library\CMSIS\Include\core_cm0.h
+.\obj\system_cw3802.o: ..\Library\CMSIS\Include\core_cmInstr.h
+.\obj\system_cw3802.o: ..\Library\CMSIS\Include\core_cmFunc.h
+.\obj\system_cw3802.o: ..\Library\Device\ChipWise\cw3802\Include\system_cw3802.h
+.\obj\system_cw3802.o: D:\Keil5.27\Core\ARM\ARMCC\Bin\..\include\stdio.h
+.\obj\system_cw3802.o: ..\Library\StdDriver\inc\clk.h
+.\obj\system_cw3802.o: ..\Library\Device\ChipWise\cw3802\Include\cw3802.h
+.\obj\system_cw3802.o: ..\Library\StdDriver\inc\gpio.h
+.\obj\system_cw3802.o: ..\Library\StdDriver\inc\timer.h

@@ -1,0 +1,177 @@
+;#<FEEDBACK># ARM Linker, 5060750: Last Updated: Tue May 26 18:43:18 2020
+;VERSION 0.2
+;FILE adc.o
+ADC_Check_Convert_Done <= USED 0
+ADC_Clear_Convert_Done_Flag <= USED 0
+ADC_Convert_Mode_Choose <= USED 0
+ADC_Current_Source_Disable <= USED 0
+ADC_Current_Source_Enable <= USED 0
+ADC_Disable <= USED 0
+ADC_Enable <= USED 0
+ADC_Get_Convert_Value <= USED 0
+ADC_IOP_Disable <= USED 0
+ADC_IOP_Enable <= USED 0
+ADC_OOP_Disable <= USED 0
+ADC_OOP_Enable <= USED 0
+ADC_Ofs_Trim_Disable <= USED 0
+ADC_Ofs_Trim_Enable <= USED 0
+ADC_Reset_Hold <= USED 0
+ADC_Reset_Release <= USED 0
+ADC_Signal_Rang_Choose <= USED 0
+ADC_Start_Convert <= USED 0
+ADC_StructInit <= USED 0
+__asm___5_adc_c_c1fc1e0e____REV16 <= USED 0
+__asm___5_adc_c_c1fc1e0e____REVSH <= USED 0
+;FILE adc_misc.o
+ADC_measure <= USED 0
+__asm___10_adc_misc_c_f9e64e63____REV16 <= USED 0
+__asm___10_adc_misc_c_f9e64e63____REVSH <= USED 0
+ampa_zero <= USED 0
+switch_channel <= USED 0
+;FILE apl.o
+__asm___5_apl_c_1f346695____REV16 <= USED 0
+__asm___5_apl_c_1f346695____REVSH <= USED 0
+;FILE app.o
+__asm___5_app_c_d488f22b____REV16 <= USED 0
+__asm___5_app_c_d488f22b____REVSH <= USED 0
+;FILE ble_i2c.o
+__asm___9_ble_i2c_c_e21fec8d____REV16 <= USED 0
+__asm___9_ble_i2c_c_e21fec8d____REVSH <= USED 0
+read_ble_mac <= USED 0
+;FILE ble_updata_i2c.o
+BLE_updata_hander <= USED 0
+Updata_reset_ble <= USED 0
+__asm___16_ble_updata_i2c_c_buffer1____REV16 <= USED 0
+__asm___16_ble_updata_i2c_c_buffer1____REVSH <= USED 0
+i2c_updata_delay <= USED 0
+p1_I2C_read_updata <= USED 0
+p1_I2C_read_updata_1 <= USED 0
+p1_I2C_read_updata_data <= USED 0
+p1_I2C_start_updata <= USED 0
+p1_I2C_stop_updata <= USED 0
+p1_I2C_write_updata <= USED 0
+p1_I2C_write_updata_data <= USED 0
+p2_I2C_read_updata <= USED 0
+p2_I2C_read_updata_1 <= USED 0
+p2_I2C_read_updata_data <= USED 0
+p2_I2C_start_updata <= USED 0
+p2_I2C_stop_updata <= USED 0
+p2_I2C_write_updata <= USED 0
+p2_I2C_write_updata_addr <= USED 0
+p2_I2C_write_updata_data <= USED 0
+;FILE check_bat.o
+__asm___11_check_bat_c_df363481____REV16 <= USED 0
+__asm___11_check_bat_c_df363481____REVSH <= USED 0
+;FILE clk.o
+__asm___5_clk_c_4a050f84____REV16 <= USED 0
+__asm___5_clk_c_4a050f84____REVSH <= USED 0
+;FILE crc32.o
+crc32_calc <= USED 0
+init_crc32_table <= USED 0
+;FILE cw3802_it.o
+__asm___11_cw3802_it_c_b672aa62____REV16 <= USED 0
+__asm___11_cw3802_it_c_b672aa62____REVSH <= USED 0
+;FILE delay.o
+Delay_Init <= USED 0
+Delay_ms <= USED 0
+Delay_us <= USED 0
+__asm___7_delay_c_19c669a7____REV16 <= USED 0
+__asm___7_delay_c_19c669a7____REVSH <= USED 0
+delay_us <= USED 0
+;FILE gpio.o
+GPIO_ClrTriggerEdge <= USED 0
+GPIO_DisableDebounce <= USED 0
+GPIO_DisableWakeUpInt <= USED 0
+GPIO_DisableWakeup <= USED 0
+GPIO_EnableDebounce <= USED 0
+GPIO_EnableWakeUpInt <= USED 0
+GPIO_EnableWakeup <= USED 0
+GPIO_PUP_Disable <= USED 0
+GPIO_PUP_Enable <= USED 0
+GPIO_Pin54_Misc <= USED 0
+GPIO_Pin55_Misc <= USED 0
+GPIO_Set_ADCIO <= USED 0
+__asm___6_gpio_c_01ff9eb4____REV16 <= USED 0
+__asm___6_gpio_c_01ff9eb4____REVSH <= USED 0
+;FILE keyboard.o
+__asm___10_keyboard_c_ada5e7bd____REV16 <= USED 0
+__asm___10_keyboard_c_ada5e7bd____REVSH <= USED 0
+;FILE lt8900.o
+__asm___8_lt8900_c_30ea7be0____REV16 <= USED 0
+__asm___8_lt8900_c_30ea7be0____REVSH <= USED 0
+retransmit_dis <= USED 0
+retransmit_en <= USED 0
+sleep_mode <= USED 0
+wakeup_mode <= USED 0
+;FILE main.o
+__asm___6_main_c_f_Up3802____REV16 <= USED 0
+__asm___6_main_c_f_Up3802____REVSH <= USED 0
+;FILE measuring.o
+__asm___11_measuring_c_d2386500____REV16 <= USED 0
+__asm___11_measuring_c_d2386500____REVSH <= USED 0
+;FILE rf.o
+__asm___4_rf_c_test_rf____REV16 <= USED 0
+__asm___4_rf_c_test_rf____REVSH <= USED 0
+get_device_id <= USED 0
+get_p1_id <= USED 0
+get_p1_match_status <= USED 0
+get_p2_id <= USED 0
+get_p2_match_status <= USED 0
+get_rf_id <= USED 0
+get_rf_status <= USED 0
+rf_keycode <= USED 0
+rf_keycode_up <= USED 0
+set_rf_keydown <= USED 0
+set_rf_keyup <= USED 0
+set_special_channel <= USED 0
+;FILE savekeycnt.o
+__asm___12_SaveKeyCnt_c_ede8ed29____REV16 <= USED 0
+__asm___12_SaveKeyCnt_c_ede8ed29____REVSH <= USED 0
+;FILE spi.o
+SPI_StructInit <= USED 0
+__asm___5_spi_c_6fabcf5d____REV16 <= USED 0
+__asm___5_spi_c_6fabcf5d____REVSH <= USED 0
+;FILE startup_cw3802.o
+;FILE system_cw3802.o
+SysGet_HCLKFreq <= USED 0
+SysGet_PLLClockFreq <= USED 0
+SystemCoreClockUpdate <= USED 0
+__asm___15_system_cw3802_c_5d646a67____REV16 <= USED 0
+__asm___15_system_cw3802_c_5d646a67____REVSH <= USED 0
+;FILE timer.o
+Timer_Get_CV <= USED 0
+Timer_SetLC <= USED 0
+__asm___7_timer_c_23fa279e____REV16 <= USED 0
+__asm___7_timer_c_23fa279e____REVSH <= USED 0
+;FILE timer_misc.o
+__asm___12_timer_misc_c_797160bc____REV16 <= USED 0
+__asm___12_timer_misc_c_797160bc____REVSH <= USED 0
+;FILE uart.o
+UART_DisableInt <= USED 0
+UART_EnableInt <= USED 0
+UART_GetIntFlag <= USED 0
+UART_Read <= USED 0
+__asm___6_uart_c_fputc____REV16 <= USED 0
+__asm___6_uart_c_fputc____REVSH <= USED 0
+;FILE usb.o
+__asm___5_usb_c_DATA_EP____REV16 <= USED 0
+__asm___5_usb_c_DATA_EP____REVSH <= USED 0
+;FILE usb_app.o
+__asm___9_usb_app_c_4d15c011____REV16 <= USED 0
+__asm___9_usb_app_c_4d15c011____REVSH <= USED 0
+;FILE usb_ep0_commun.o
+SET_EP0_DATA <= USED 0
+__asm___16_USB_EP0_commun_c_bEP0_Com____REV16 <= USED 0
+__asm___16_USB_EP0_commun_c_bEP0_Com____REVSH <= USED 0
+;FILE usb_up3802.o
+__asm___12_USB_Up3802_c_3bf3267e____REV16 <= USED 0
+__asm___12_USB_Up3802_c_3bf3267e____REVSH <= USED 0
+;FILE wdt.o
+WDT_DisableInt <= USED 0
+WDT_EnableInt <= USED 0
+WDT_Get_CCVR <= USED 0
+WDT_Get_CLR <= USED 0
+WDT_Get_CMR <= USED 0
+WDT_SetCMR <= USED 0
+__asm___5_wdt_c_c7476f59____REV16 <= USED 0
+__asm___5_wdt_c_c7476f59____REVSH <= USED 0
